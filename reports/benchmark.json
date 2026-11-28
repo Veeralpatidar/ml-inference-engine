@@ -1,0 +1,29 @@
+{
+  "heldout_accuracy": 0.9777777777777777,
+  "heldout_rows": 450,
+  "scope": "scikit-learn digits real dataset; CPU local burst, 3 trials each; cache disabled; Python allocations only; excludes training",
+  "1": {
+    "seconds": 0.29045030199999644,
+    "throughput_rps": 1549.3184097291987,
+    "p50_ms": 147.25966750000907,
+    "p95_ms": 266.83959035000765,
+    "batches": 450,
+    "python_peak_kib": 837.78125
+  },
+  "8": {
+    "seconds": 0.05287986599999783,
+    "throughput_rps": 8509.855149784578,
+    "p50_ms": 25.90128399999969,
+    "p95_ms": 41.40062325000855,
+    "batches": 57,
+    "python_peak_kib": 844.9609375
+  },
+  "32": {
+    "seconds": 0.026005810000000906,
+    "throughput_rps": 17303.825568208962,
+    "p50_ms": 12.237325999997495,
+    "p95_ms": 16.10914620000088,
+    "batches": 15,
+    "python_peak_kib": 880.83203125
+  }
+}
